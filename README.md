@@ -89,7 +89,15 @@ The findings highlight areas where further operational investigation could be va
 - **Workload monitoring:** Monthly and clinic-level activity patterns could support capacity planning.
 
 These are potential applications of the analysis, not proven interventions or measured improvements.
+## Power BI Dashboard Previews
 
+### Dashboard Overview
+
+![Power BI Dashboard Overview](powerbi_dashboard_overview.png)
+
+### Dashboard Details
+
+![Power BI Dashboard Details](powerbi_dashboard_details.png)
 ## 7. Project Deliverables
 
 | File | Description |

@@ -93,11 +93,11 @@ These are potential applications of the analysis, not proven interventions or me
 
 ### Dashboard Overview
 
-![Power BI Dashboard Overview](powerbi_dashboard_overview.png)
+![Power BI Dashboard Overview](powerbi_dashboard_overview.png.png)
 
 ### Dashboard Details
 
-![Power BI Dashboard Details](powerbi_dashboard_details.png)
+![Power BI Dashboard Details](powerbi_dashboard_details.png.png)
 ## 7. Project Deliverables
 
 | File | Description |

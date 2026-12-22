@@ -103,9 +103,9 @@ These are potential applications of the analysis, not proven interventions or me
 | File | Description |
 |---|---|
 | `Eye_Clinic_Excel_Analysis.xlsx` | Excel workbook containing the dataset, executive summary, PivotTable analysis and interactive dashboard |
-| `Eye_Clinic_Dashboard.pdf` | PDF export of the Excel dashboard |
+| `Eye_Clinic_Excel_Analysis_Dashboard.pdf` | PDF export of the Excel dashboard |
 | `SQL/eye_clinic_analysis.sql` | Nine SQL queries developed in Google BigQuery |
-| `Eye_Clinic_Power_BI_Analysis.pbix` | Interactive Power BI report |
+| `Eye_Clinic_PowerBI_Analysis.pbix` | Interactive Power BI report |
 
 ## 8. Skills Demonstrated
 
